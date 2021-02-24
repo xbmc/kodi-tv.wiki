@@ -1,0 +1,1 @@
+The new Kodi web site uses GatsbyJS to create a static site from various content sources. It is hosted on Netlify, and updates happen automatically when changes are pushed to the `main` branch of this repo.  This documentation should (hopefully) help folks maintain and update the site as needed.
