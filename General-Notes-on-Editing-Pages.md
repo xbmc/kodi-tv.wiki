@@ -1,4 +1,4 @@
-## Git Repo Ettiquite
+## Git Repo Etiquette
 
 If you are involved in the initial development, you may make commits directly to the `main` branch. Once we are in production, there will be a `staging` branch, and we will ask everyone to commit against that. Once changes have been reviewed there, one of the site maintainers will merge the changes from `staging` into `main`.  At this point, we are not requiring folks to fork the repo and submit PRs, but that may become the case in the future.
 
