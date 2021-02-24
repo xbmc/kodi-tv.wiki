@@ -1,6 +1,6 @@
 ## Introduction
 
-The download distributions are managed in a YAML file located at `src/data/distributions.yaml`. This file is converted into GraphQL at build time using the custom script at `plugins/gatsby-source-kodidists/gatsby-node.js`.  Note that if you edit this file while running the gatsby development environment, you will need to quit and restart it.  The YAML file is only loaded once at the beginning of the build process.
+The download distributions are managed in a YAML file located at `src/data/distributions.yaml`. This file is converted into GraphQL at build time using the custom script at `plugins/gatsby-source-kodidists/gatsby-node.js`.  Note that if you edit this YAML file while running the gatsby development environment, you will need to quit and restart it.  The YAML file is only loaded once at the beginning of the build process.
 
 ## Anatomy of the File
 
