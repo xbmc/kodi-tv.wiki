@@ -1,6 +1,6 @@
 ## Introduction
 
-The store is managed in a YAML file located at `src/data/store.yaml`. This file is converted into GraphQL at build time using the custom script at `plugins/gatsby-source-kodistore/gatsby-node.js`.  Note that if you edit this file while running the gatsby development environment, you will need to quit and restart it.  The YAML file is only loaded once at the beginning of the build process.
+The store is managed in a YAML file located at `src/data/store.yaml`. This file is converted into GraphQL at build time using the custom script at `plugins/gatsby-source-kodistore/gatsby-node.js`.  Note that if you edit this YAML file while running the gatsby development environment, you will need to quit and restart it.  The YAML file is only loaded once at the beginning of the build process.
 
 ## Anatomy of the File
 
