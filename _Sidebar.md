@@ -10,7 +10,8 @@
 [Editing the Download Distributions](Editing-the-Download-Distributions)  
 [Editing the Store](Editing-the-Store)  
 [Editing the Featured Add-Ons](Editing-the-Featured-Add-Ons)  
-[Blog Posts](Blog-Posts)
+[Blog Posts](Blog-Posts)  
+[Site Builds](Site-Builds)
 
 # Dynamic Content
 coming soon
