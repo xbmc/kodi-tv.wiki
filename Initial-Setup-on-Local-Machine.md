@@ -1,0 +1,27 @@
+## Install GatsbyJS
+
+While technically it is possible to edit many of the pages with just a text editor, installing GatsbyJS locally allows you to preview how the page will look in your web browser.  To install GatsbyJS (and NodeJS), please follow these instructions:
+
+https://www.gatsbyjs.com/docs/tutorial/part-zero/
+
+## Getting the Kodi-TV Site Code
+
+The kodi-tv site code is all in this repo.  You either need to use `git` from the command line or a desktop client of some sort to get the repo on your local machine.  Once you can that, from a command like, `cd` into the directory and run `npm install`. That will install and needed dependencies so that you can run GatsbyJS to preview the site.
+
+## Setting Up Some Local Environment Variables
+
+A few of the site functions require environment variables to build correctly.  To create those environment variables, you need to add a file called `.env.development` in the root of the kodi-tv directory.  Because this file contains sensitive API keys, it is ignored by git and will not be uploaded to the repo.  You will need the following in the file:
+
+```
+AWS_ID=<see team OnePassword>
+AWS_KEY=<see team OnePassword>
+AWS_DBNAME=donations-dev
+GATSBY_PAYPAL_URL=https://www.sandbox.paypal.com/cgi-bin/webscr
+GATSBY_STRIPE_APIKEY=<see team OnePassword>
+GATSBY_SITEURL=https://kodi-tv.netlify.app
+```
+If you do not have access to the Team OnePassword where the kodi-tv API keys are stored, please post something in the Slack **#website** channel.
+
+## Running GatsbyJS
+
+You should now be able to type `gatsby develop` from the kodi-tv directory. If all goes well, at the end there will be a message with a URL you can use on your local machine to see the version of the site on your machine.  For the most part, changes you make will be reflected immediately. Sometimes you do have to restart the development server.  To do that, type `CNTL-C` in your command line window and then start the development environment again using `gatsby develop`.
