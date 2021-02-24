@@ -9,7 +9,8 @@
 [Editing Static Pages](Editing-Static-Pages)  
 [Editing the Download Distributions](Editing-the-Download-Distributions)  
 [Editing the Store](Editing-the-Store)  
-[Editing the Featured Add-Ons](Editing-the-Featured-Add-Ons)
+[Editing the Featured Add-Ons](Editing-the-Featured-Add-Ons)  
+[Blog Posts](Blog-Posts)
 
 # Dynamic Content
 coming soon
