@@ -1,0 +1,1 @@
+Many of the pages on the site are relatively simple static pages (or at least mostly static).  Those files are in `src/pages` and can be edited with any text editor.  These are all `mdx` files, meaning they can use Markdown and JSX for formatting.
