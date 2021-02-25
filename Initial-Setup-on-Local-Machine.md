@@ -25,3 +25,5 @@ If you do not have access to the Team OnePassword where the kodi-tv API keys are
 ## Running GatsbyJS
 
 You should now be able to type `gatsby develop` from the kodi-tv directory. If all goes well, at the end there will be a message with a URL you can use on your local machine to see the version of the site on your machine.  For the most part, changes you make will be reflected immediately. Sometimes you do have to restart the development server.  To do that, type `CNTL-C` in your command line window and then start the development environment again using `gatsby develop`.
+
+In some cases, Gatsby may fail to run because the executable can't be found in the path.  If you don't want to fix that, you can try using `npm run develop` instead. That takes longer to run, but it does work as an alternative.
