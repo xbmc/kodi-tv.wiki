@@ -6,7 +6,7 @@ https://www.gatsbyjs.com/docs/tutorial/part-zero/
 
 ## Getting the Kodi-TV Site Code
 
-The kodi-tv site code is all in this repo.  You either need to use `git` from the command line or a desktop client of some sort to get the repo on your local machine.  Once you can that, from a command like, `cd` into the directory and run `npm install`. That will install and needed dependencies so that you can run GatsbyJS to preview the site.
+The kodi-tv site code is all in this repo.  You either need to use `git` from the command line or a desktop client of some sort to get the repo on your local machine.  Once you can that, from a command line, `cd` into the directory and run `npm install`. That will install and needed dependencies so that you can run GatsbyJS to preview the site.
 
 ## Setting Up Some Local Environment Variables
 
