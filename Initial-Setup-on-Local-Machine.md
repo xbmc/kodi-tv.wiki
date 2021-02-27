@@ -4,6 +4,8 @@ While technically it is possible to edit many of the pages with just a text edit
 
 https://www.gatsbyjs.com/docs/tutorial/part-zero/
 
+**NOTE:** The Gatsby instructions talk about installing and setting a particular version of Node. The primary developer of the new site used Node 14.9.0. It might not matter if you have an existing version that is slightly different than that, but if you're installing from scratch, it's probably worth using that version as the default.
+
 ## Getting the Kodi-TV Site Code
 
 The kodi-tv site code is all in this repo.  You either need to use `git` from the command line or a desktop client of some sort to get the repo on your local machine.  Once you can that, from a command line, `cd` into the directory and run `npm install`. That will install and needed dependencies so that you can run GatsbyJS to preview the site.
