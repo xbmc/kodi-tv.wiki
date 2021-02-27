@@ -12,7 +12,9 @@ The kodi-tv site code is all in this repo.  You either need to use `git` from th
 
 ## Setting Up Some Local Environment Variables
 
-A few of the site functions require environment variables to build correctly.  To create those environment variables, you need to add a file called `.env.development` in the root of the kodi-tv directory.  Because this file contains sensitive API keys, it is ignored by git and will not be uploaded to the repo.  You will need the following in the file:
+**You may skip this section unless you need to work on the donor wall, the Stripe donation form, or the Paypal donation form.**
+
+You will need to create some environment variables for things to work properly.  To create those environment variables, you need to add a file called `.env.development` in the root of the kodi-tv directory.  Because this file contains sensitive API keys, it is ignored by git and will not be uploaded to the repo.  You will need the following in the file:
 
 ```
 AWS_ID=<see team OnePassword>
