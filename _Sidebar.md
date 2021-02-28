@@ -6,7 +6,7 @@
 
 # Editing Pages
 [General Notes on Editing Pages](General-Notes-on-Editing-Pages)  
-[Information on Site Builds](Site-Builds)
+[Information on Site Builds](Site-Builds)  
 [Static Pages](Static-Pages)  
 [Download Distributions](Download-Distributions)  
 [Store Items](Store-Items)  
