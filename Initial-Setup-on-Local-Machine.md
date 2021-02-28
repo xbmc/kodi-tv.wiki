@@ -1,3 +1,6 @@
+## Introduction
+If you are working on blog posts, store items, or download distributions, you **DO NOT** need to install anything.  All manangement of those items is done via the Netlify CMS.  If you are just going to change the featured add-ons, you can likely do that with just a text editor and the Github repo for the site. So you wouldn't need to do any of the steps below either.  Please see the section on editing pages for more information.
+
 ## Installing GatsbyJS
 
 While technically it is possible to edit many of the pages with just a text editor, installing GatsbyJS locally allows you to preview how the page will look in your web browser.  To install GatsbyJS (and NodeJS), please follow these instructions:
