@@ -6,7 +6,7 @@
 
 # Editing Pages
 [General Notes on Editing Pages](General-Notes-on-Editing-Pages)  
-[Static Pages](Editing-Static-Pages)  
+[Static Pages](Static-Pages)  
 [Download Distributions](Download-Distributions)  
 [Store Items](Store-Items)  
 [Featured Add-Ons](Featured-Add-Ons)  
