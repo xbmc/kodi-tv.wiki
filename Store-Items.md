@@ -9,7 +9,7 @@ When you first log in, you'll be presented with a list of existing blog posts. O
 
 ## Adding a New Store Item
 
-Once you have logged in and switched to the Store list, you can click the button labeled **New Store** in the upper left part of the page.  Store items have a name, URL, group number, and image.
+Once you have logged in and switched to the Store list, you can click the button labeled **New Item** in the upper left part of the page.  Store items have a name, URL, group number, and image.
 
 **Notes:**
 
