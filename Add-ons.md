@@ -152,3 +152,6 @@ For each add-ons section you want, you need to do a set of things:
 1. In `/static/images/addons/` copy the folder from the current version of Kodi and rename it to the new version.
 1. In `/src/data/addons/` copy the folder from the current version of Kodi and rename it to the new version.
 1. In `src/templates/` copy the folder from the current version of Kodi and rename it to the new version.
+1. In `/src/pages/addons/` copy the folder from the current version of Kodi and rename it to the new version.  In each file in that folder, update the **MetadataHeader** component call with the correct version name.
+1. In `/src/pages/addons/index.mdx` add a link to the add-ons for the new version of Kodi.
+1. In `/static/admin/config.yml` copy the `files` section (see example above) for the current version of Kodi and the update the version name where needed.
