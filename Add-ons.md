@@ -8,7 +8,7 @@ There are many pieces that work together to create the add-on section of the web
 
 ### The gatsby-source-kodiaddon Plugin
 
-The plugin was written, in theory, to be called multiple times with different settings, but current testing has shown that configuration doesn't work properly.  Given that Each version of Kodi requires a separate copy of the plugin tagged with the version name at the end. (So `gatsby-source-kodiaddon-matrix` for the Matrix add-ons).  The plugin downloads a copy of the `addons.xml` file and parses it.  It also reads a file in `src/data/addons/<version>/featured.xml` to tag the featured addons for the main add-ons page and a file in `src/data/addons/<version>/history.json` that helps the build system know which add-ons are new/updated.  When the parsing is complete, the `history.json` file is updated.
+The plugin was written, in theory, to be called multiple times with different settings, but current testing has shown that configuration doesn't work properly.  Given that Each version of Kodi requires a separate copy of the plugin tagged with the version name at the end. (So `gatsby-source-kodiaddon-matrix` for the Matrix add-ons).  The plugin downloads a copy of the `addons.xml` file and parses it.  It also reads a file in `src/data/addons/<version>/featured.xml` to tag the featured addons for the main add-ons page and a file in `src/data/addons/<version>/history.json` that helps the build system know which add-ons are new/updated.  During parsing, images for new and updated add-ons are downloads and stored in `static/images/addons/<version>/<addonid>`. When the parsing is complete, the `history.json` file is updated.
 
 ### Configuration in gatsby-config.js
 
