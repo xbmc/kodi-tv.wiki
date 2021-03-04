@@ -15,7 +15,7 @@
 
 
 # Dynamic Content
-coming soon
+[Add-ons](Add-ons)
 
 # Site Template
 coming soon
