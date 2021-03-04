@@ -176,7 +176,7 @@ For each add-ons section you want, you need to do a set of things:
 
 1. In `plugins` duplicate one of the existing `gatsby-source-kodiaddon` folders.  Rename it to match the version name for the new version of Kodi.  In the `package.json` file in that folder, change the `name:` entry to match the folder name.
 1. In `gatsby-config.js` copy the section in the plugin area (see above for example) from one of the other versions and change the version name in `resolve:` and `kodiversion` entries.
-1. In `gatsby-config.js` copy the section in the sideNav constant (see above for example) from one of the other versions and change the path and title as needed.
+1. In `gatsby-config.js` copy the section in the sideNav constant (see above for example) from one of the other versions and change the paths and titles as needed.
 1. In `gatsby-node.js` copy the area that initiates the page generation (see above for example) and then change the version name as needed.  Please note that capitalization will matter here, so match your change to the original.
 1. In `/static/images/addons/` copy the folder from the current version of Kodi and rename it to the new version.
 1. In `/src/data/addons/` copy the folder from the current version of Kodi and rename it to the new version.
