@@ -21,5 +21,6 @@ Each version of the plugin requires an entry in plugins section of the  `gatsby-
         kodiversion: "matrix",
         kodimirror: "ftp.halifax.rwth-aachen.de/xbmc",
       },
+    },
 ``` 
 
