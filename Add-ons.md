@@ -47,6 +47,35 @@ In addition, there is a separate sub-header for each Kodi version that is define
   },
 ```
 
+### Managing Featured Add-ons from the Web Interface
+There is a section of the CMS configuration file that defines the area that is used to manage featured add-ons from the web.  It looks like this:
+```
+  - name: 'featuredaddons'
+    label: 'Featured Add-ons'
+    files:
+      - name: 'matrixfeaturedlist'
+        label: "Matrix Featured Add-ons List"
+        file: 'src/data/addons/matrix/featured.yaml'
+        fields:
+          - name: 'addons'
+            label: 'Add-ons'
+            label_singular: 'Add-on'
+            widget: 'list'
+            summary: '{{addonid}}'
+            fields:
+              - { name: 'addonid', label: 'Add-on ID', widget: 'string' }
+      - name: 'leiafeaturedlist'
+        label: "Leia Featured Add-ons List"
+        file: 'src/data/addons/leia/featured.yaml'
+        fields:
+          - name: 'addons'
+            label: 'Add-ons'
+            label_singular: 'Add-on'
+            widget: 'list'
+            summary: '{{addonid}}'
+            fields:
+```
+
 ### Semi-static Pages
 
 The file `src/pages/addons/index.mdx` is the main page for all add-ons.  There is a link in that file to the add-on section for each version of Kodi.  Each addon section has it's own set of static pages as well.
