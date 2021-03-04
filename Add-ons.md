@@ -23,7 +23,30 @@ Each version of the plugin requires an entry in plugins section of the  `gatsby-
       },
     },
 ```
- 
+
+In addition, there is a separate sub-header for each Kodi version that is defined in the **sideNav** constant.  Here's what that looks like:
+
+```
+  {
+    rootPath: "/addons/matrix",
+    menuType: "submenu",
+    nav: [
+      {
+        title: "Matrix Add-Ons",
+        path: "/addons/matrix",
+      },
+      {
+        title: "Search Matrix Add-Ons",
+        path: "/addons/matrix/search",
+      },
+      {
+        title: "Top Matrix Add-on Authors",
+        path: "/addons/matrix/top-authors",
+      },
+    ],
+  },
+```
+
 ### Semi-static Pages
 
 The file `src/pages/addons/index.mdx` is the main page for all add-ons.  There is a link in that file to the add-on section for each version of Kodi.  Each addon section has it's own set of static pages as well.
