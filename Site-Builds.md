@@ -67,7 +67,7 @@ jobs:
         run: npm install
 
       - name: Build Gatsby site
-        run: npm run build --log-pages
+        run: npm run build
         env:
           GATSBY_EXPERIMENTAL_PAGE_BUILD_ON_DATA_CHANGES: true
 
