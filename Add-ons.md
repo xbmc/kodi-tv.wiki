@@ -55,4 +55,88 @@ The file `src/pages/addons/index.mdx` is the main page for all add-ons.  There i
 * `src/pages/addons/<version>/search.mdx` is the add-on search interface for that Kodi version's add-ons.
 * `src/pages/addons/<version>/top-authors.mdx` is the dynamically generated list of top add-on authors for that Kodi version.
 
+### Auto-generated Pages
+Each Kodi version has a folder of templates in `/src/templates/<version>/` that generate various pages:
 
+* `/addon.tsx` generates the add-on details page for every add-on.
+* `author.tsx` generates the author page for everyone author. This is primarily a list of the add-ons that author created.
+* `categories.tsx` generates the page that contains a list of add-ons for a given category.
+
+### Page Generation Code
+Each Kodi version has a set of entries in `gatsby-node.js` that initiates the generation of the pages for the add-ons section.  It looks like this:
+
+```
+// *** Begin Matrix Addon Page Builds
+  const matrixaddonresults = await graphql(`
+    query MyQuery {
+      allMatrixAddon {
+        edges {
+          node {
+            slug
+          }
+        }
+      }
+    }
+  `)
+
+  matrixaddonresults.data.allMatrixAddon.edges.forEach(({ node }) => {
+    createPage({
+      path: "addons/matrix/" + node.slug,
+      component: path.resolve(`src/templates/matrix/addon.tsx`),
+      context: {
+        // Data passed to context is available
+        // in page queries as GraphQL variables.
+        slug: node.slug,
+      },
+    })
+  })
+
+  const matrixcategoryresults = await graphql(`
+    query MyQuery {
+      allMatrixCategory {
+        edges {
+          node {
+            slug
+          }
+        }
+      }
+    }
+  `)
+
+  matrixcategoryresults.data.allMatrixCategory.edges.forEach(({ node }) => {
+    createPage({
+      path: "addons/matrix/category/" + node.slug,
+      component: path.resolve(`src/templates/matrix/category.tsx`),
+      context: {
+        // Data passed to context is available
+        // in page queries as GraphQL variables.
+        slug: node.slug,
+      },
+    })
+  })
+
+  const matrixauthorresults = await graphql(`
+    query MyQuery {
+      allMatrixAuthor {
+        edges {
+          node {
+            slug
+          }
+        }
+      }
+    }
+  `)
+
+  matrixauthorresults.data.allMatrixAuthor.edges.forEach(({ node }) => {
+    createPage({
+      path: "addons/matrix/author/" + node.slug,
+      component: path.resolve(`src/templates/matrix/author.tsx`),
+      context: {
+        // Data passed to context is available
+        // in page queries as GraphQL variables.
+        slug: node.slug,
+      },
+    })
+  })
+// *** End Matrix Addon Page Builds
+```
