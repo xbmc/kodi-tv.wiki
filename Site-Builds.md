@@ -15,7 +15,7 @@ Netlify has a bot that monitors builds. If you request a number of builds back-t
 Any time new updates are pushed to the `kodi-tv` repo's `main` branch, that triggers a site build at Netlify.
 
 ### Daily Updates of Add-on Pages
-There is a scheduled GitHub action that grabs a current copy of the site code, runs a build, and then pushes updated files (the history.json for each Add-on repo the site tracks plus any new/updated add-on images) back to the `kodi-tv` repo's `main` branch.  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
+There is a scheduled GitHub action that grabs a current copy of the site code, runs a build, and then pushes updated files (the `history.json` for each Add-on repo the site tracks plus any new/updated add-on images) back to the `kodi-tv` repo's `main` branch.  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
 
 #### Editing the GitHub Action
 The GitHub action is stored in the repo at `.github/workflows/update-addon-history.yml`.  Here's the current action:
