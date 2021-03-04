@@ -24,4 +24,12 @@ Each version of the plugin requires an entry in plugins section of the  `gatsby-
     },
 ```
  
-### 
+### Semi-static Pages
+
+The file `src/pages/addons/index.mdx` is the main page for all add-ons.  There is a link in that file to the add-on section for each version of Kodi.  Each addon section has it's own set of static pages as well.
+
+* `src/pages/addons/<version>/index.mdx` is the main page for each section and has dynamically generate content for featured add-ons, new add-ons, updated addons, as well as the categories of add-ons available.
+* `src/pages/addons/<version>/search.mdx` is the add-on search interface for that Kodi version's add-ons.
+* `src/pages/addons/<version>/top-authors.mdx` is the dynamically generated list of top add-on authors for that Kodi version.
+
+
