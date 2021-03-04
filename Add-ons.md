@@ -1,0 +1,3 @@
+## Introduction
+
+The website currently provides two sections of add-ons (the current version of Kodi and one version back).  During beta for the next version of Kodi, that one is also added.  The add-on section of the website for each Kodi version is created based on the `addons.xml` file for that version and is downloaded from the mirrors each time the site is built.  A custom Gatsby plugin parses the `addons.xml` file and downloads images for any new/updated add-ons so that other Gatsby functions can build all the pages.
