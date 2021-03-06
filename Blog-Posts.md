@@ -11,7 +11,10 @@ When you first log in, you'll be presented with a list of existing blog posts, a
 
 Once you have logged in, you can click the button labeled **New Blog** in the upper left part of the page.  Blog posts have a title, publish date, author (optional), featured image (optional), and body.  The featured image can be uploaded when you create the post, or you can use any image that has been used in a blog post before.
 
-You can save posts at any time, and a post must be saved at least one before you can publish it.  Once saved, to publish a post you set the status to **READY** and then select the **PUBLISH NOW** option from the publish menu.  This will generate a series of commits to the `main` branch, and that will trigger a site build.
+You can save posts at any time (but please see the section below on previewing a blog entry) and a post must be saved at least one before you can publish it.  Once saved, to publish a post you set the status to **READY** and then select the **PUBLISH NOW** option from the publish menu.  This will generate a series of commits to the `main` branch, and that will trigger a site build.
+
+## Previewing a Blog Entry
+Any time you save an unpublished blog entry, Netlify will generate a special version of the site with the new post. When you save the post, you will see a link appear that says **Check for Preview**.  Clicking that will ask Netlify if the preview site is done yet. If it is, the link will change to **View Preview**.  It takes 5 - 6 minutes to build a preview, so you will need to be patient. Those build minutes count against our total build minutes, so please don't save every ten words, or you we will end up having to buy build minutes to make it through the month.
 
 ## Editing a Published Blog Entry
 Find the entry you want to edit and open it. Once you open an entry, you get the same editor you used to create a post.  Once you save it, you again need to set the post status to **READY** and the use the **PUBLISH NOW** option in the publish menu.
