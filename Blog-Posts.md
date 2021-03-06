@@ -11,7 +11,7 @@ When you first log in, you'll be presented with a list of existing blog posts, a
 
 Once you have logged in, you can click the button labeled **New Blog** in the upper left part of the page.  Blog posts have a title, publish date, author (optional), tags (optional, and more than one), featured image (optional), and body.  The featured image can be uploaded when you create the post, or you can use any image that has been used in a blog post before.
 
-> **A note about image sizes:** To help give the blog index a consistent look, all images should be in a 2.2:1 aspect ration (that's 1100px x 500px or 1920 x 873px, for instance). Please name them something understandable. We already have a number of `903895035_u4895723084234e_823570234.jpg` type files from the older blog, so let's not make it worse.
+> **A note about image sizes:** To help give the blog index a consistent look, all images should be 1920px wide and at least 500px tall. Please name them something understandable. We already have a number of `903895035_u4895723084234e_823570234.jpg` type files from the older blog, so let's not make it worse.
 
 You can save posts at any time (but please see the section below on previewing a blog entry) and a post must be saved at least one before you can publish it.  Once saved, to publish a post you set the status to **READY** and then select the **PUBLISH NOW** option from the publish menu.  This will generate a series of commits to the `main` branch, and that will trigger a site build.
 
