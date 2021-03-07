@@ -12,7 +12,12 @@ Site builds for the live site are done automatically whenever things like blog p
 Netlify has a bot that monitors builds. If you request a number of builds back-to-back (like editing a bunch of blog posts quickly), the bot will hold all the changes until there haven't been any for a few minutes.  Then it will build everything once.  So if you did a bunch of edits and are wondering why the site hasn't rebuilt yet, that's probably why.  Wait a few minutes, and the system should catch up.
 
 ### Builds Triggered by Updates to the Repo
+
+#### Pushes to Main
 Any time new updates are pushed to the `kodi-tv` repo's `main` branch, that triggers a site build at Netlify.
+
+#### PRs to Main
+If you fork the repo and then do a PR back to the main branch, Netlify will do a build specific for the PR.  And subsequent updates to the PR will trigger a rebuild. This is a useful way to preview suggested changes before merging them.
 
 ### Daily Updates of Add-on Pages
 There is a scheduled GitHub action that grabs a current copy of the site code, runs the script `scripts/addon-parser/app.js. The script parses the XML from the mirrors and generates json files for addons, categories, and authors for each repo it is set to run on and then pushes updated files back to the `kodi-tv` repo's `main` branch  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
