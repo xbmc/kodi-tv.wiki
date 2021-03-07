@@ -4,7 +4,7 @@ If you need to manually build the site for some reason, that has to be done from
 ## Automatic Builds
 
 ### Differential Builds
-We are employing Netlify's Gatsby caching mechanism to do differential builds, so only pages that are updated are rebuilt.  That generally means a given build will only take a couple of minutes.
+We are employing Netlify's Gatsby caching mechanism to do differential builds, so only pages that are updated are rebuilt.  That generally means a given build will only take a few of minutes.
 
 ### Builds Triggered by CMS Updates
 Site builds for the live site are done automatically whenever things like blog posts, distributions, featured add-ons, and store items (which are managed using a web interface) are updated.  
@@ -15,61 +15,55 @@ Netlify has a bot that monitors builds. If you request a number of builds back-t
 Any time new updates are pushed to the `kodi-tv` repo's `main` branch, that triggers a site build at Netlify.
 
 ### Daily Updates of Add-on Pages
-There is a scheduled GitHub action that grabs a current copy of the site code, runs a build, and then pushes updated files (the `history.json` for each Add-on repo the site tracks plus any new/updated add-on images) back to the `kodi-tv` repo's `main` branch.  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
+There is a scheduled GitHub action that grabs a current copy of the site code, runs the script `scripts/addon-parser/app.js. The script parses the XML from the mirrors and generates json files for addons, categories, and authors for each repo it is set to run on and then pushes updated files back to the `kodi-tv` repo's `main` branch  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
 
 #### Editing the GitHub Action
 The GitHub action is stored in the repo at `.github/workflows/update-addon-history.yml`.  Here's the current action:
 
 ```
-name: Update Add-on History
+name: Update Add-on Info
 
 on:
   workflow_dispatch:
   schedule:
     - cron:  '00 02 * * *'
 
+defaults:
+  run:
+    working-directory: scripts/addon-parser
+
 jobs:
   add-on-update:
-    name: Update Add-on History
+    name: Update Add-ons
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
 
-      - name: Cache gatsby paths
-        uses: actions/cache@v2
-        id: gatsbycache
-        with:
-          path: |
-            .cache
-            public
-          key: ${{ runner.os }}-gatsby-caches-${{ github.run_id }}
-          restore-keys: |
-            ${{ runner.os }}-gatsby-caches
-
-      - name: Cache npm node nodules
+      - name: Cache addon-parser npm node nodules
         uses: actions/cache@v2
         id: nodecache
         with:
           path: |
             ~/.npm
-            node_modules
-          key: ${{ runner.os }}-node-${{ hashFiles('package.json') }}
+            scripts/addon-parser/node_modules
+          key: ${{ runner.os }}-node-${{ hashFiles('scripts/addon-parser/package.json') }}
 
       - name: Set Node Version
         uses: actions/setup-node@master
         with:
-          node-version: 12.x
+          node-version: 14.x
 
       - name: Install dependencies
         if: steps.nodecache.outputs.cache-hit != 'true'
         run: npm install
 
-      - name: Build Gatsby site
-        run: npm run build
-        env:
-          GATSBY_EXPERIMENTAL_PAGE_BUILD_ON_DATA_CHANGES: true
+      - name: Run addon-parser for Leia branch
+        run: node app.js --kv=leia
+
+      - name: Run addon-parser for Matrix branch
+        run: node app.js --kv=matrix
 
       - name: Push new files back
         uses: mikeal/publish-to-github-action@master
@@ -78,5 +72,5 @@ jobs:
           BRANCH_NAME: 'main'
 ```
 
-The action loads the current `main` branch, loads any existing caches of node_modules/Gatsby, installs dependencies (only if the package.json for the site has changed), builds the Gatsby site, saves the udpated Gatsby cache, and then pushes the changed files to the `main` branch.  The caching helps cut the run time down from about 8 minutes for the first run to about 4 minutes for all subsequent runs.
+The action loads the current `main` branch, loads any existing caches of node_modules for the addon-parser script, installs dependencies (only if the package.json for addon-parser has changed), runs the script (one time for each branch we are monitoring), and then pushes the changed files to the `main` branch.
 
