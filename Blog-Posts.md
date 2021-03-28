@@ -9,7 +9,7 @@ When you first log in, you'll be presented with a list of existing blog posts, a
 
 ## Adding a New Blog Entry
 
-Once you have logged in, you can click the button labeled **New Blog** in the upper left part of the page.  Blog posts have a title, publish date, author (optional), tags (optional, and more than one), featured image (optional), and body.  The featured image can be uploaded when you create the post, or you can use any image that has been used in a blog post before.
+Once you have logged in, you can click the button labeled **New Post** in the upper right part of the page.  Blog posts have a title, publish date, author (optional), tags (optional, and more than one), featured image (optional), and body.  The featured image can be uploaded when you create the post, or you can use any image that has been used in a blog post before.
 
 You can save posts at any time (but please see the section below on previewing a blog entry) and a post must be saved at least one before you can publish it.  Once saved, to publish a post you set the status to **READY** and then select the **PUBLISH NOW** option from the publish menu.  This will generate a series of commits to the `main` branch, and that will trigger a site build.
 
