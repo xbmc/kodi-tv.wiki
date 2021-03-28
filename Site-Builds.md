@@ -20,7 +20,7 @@ Any time new updates are pushed to the `kodi-tv` repo's `main` branch, that trig
 If you fork the repo and then do a PR back to the main branch, Netlify will do a build specific for the PR.  And subsequent updates to the PR will trigger a rebuild. This is a useful way to preview suggested changes before merging them.
 
 ### Daily Updates of Add-on Pages
-There is a scheduled GitHub action that grabs a current copy of the site code, runs the script `scripts/addon-parser/app.js. The script parses the XML from the mirrors and generates json files for addons, categories, and authors for each repo it is set to run on and then pushes updated files back to the `kodi-tv` repo's `main` branch  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
+There is a scheduled GitHub action that grabs a current copy of the site code, runs the script `scripts/addon-parser/app.js`. The script parses the XML from the mirrors and generates json files for addons, categories, and authors for each repo it is set to run on and then pushes updated files back to the `kodi-tv` repo's `main` branch  That then triggers a site build at Netlify.  If there are no add-on updates, there will be no site update. That Github action is currently scheduled to run at 2am UTC. It can also be triggered manually from the **Actions** tab of the repo.
 
 #### Editing the GitHub Action
 The GitHub action is stored in the repo at `.github/workflows/update-addon-history.yml`.  Here's the current action:
