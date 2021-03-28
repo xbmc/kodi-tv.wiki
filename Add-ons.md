@@ -31,29 +31,6 @@ There is entry in plugins section of the `gatsby-config.js` file that specifies 
     },
 ```
 
-In addition, there is a separate sub-header for each Kodi version that is defined in the **sideNav** constant.  Here's what that looks like:
-
-```
-  {
-    rootPath: "/addons/matrix",
-    menuType: "submenu",
-    nav: [
-      {
-        title: "Matrix Add-Ons",
-        path: "/addons/matrix",
-      },
-      {
-        title: "Search Matrix Add-Ons",
-        path: "/addons/matrix/search",
-      },
-      {
-        title: "Top Matrix Add-on Authors",
-        path: "/addons/matrix/top-authors",
-      },
-    ],
-  },
-```
-
 ### Managing Featured Add-ons from the Web Interface
 There is a section of the CMS configuration file that defines the area that is used to manage featured add-ons from the web.  It looks like this:
 ```
@@ -83,13 +60,17 @@ There is a section of the CMS configuration file that defines the area that is u
             fields:
 ```
 
-### Semi-static Pages
+### CMS Managed Add-on Pages
 
-The file `src/pages/addons/index.mdx` is the main page for all add-ons.  There is a link in that file to the add-on section for each version of Kodi.  Each addon section has it's own set of static pages as well.
+The file `src/pages/addons/index.md` is the main page for all add-ons and can be edited via the web CMS.  There is a link in that file to the add-on section for each version of Kodi.
 
-* `src/pages/addons/<version>/index.mdx` is the main page for each section and has dynamically generate content for featured add-ons, new add-ons, updated addons, as well as the categories of add-ons available.
-* `src/pages/addons/<version>/search.mdx` is the add-on search interface for that Kodi version's add-ons.
-* `src/pages/addons/<version>/top-authors.mdx` is the dynamically generated list of top add-on authors for that Kodi version.
+### Version Specific Sections
+
+Each version of Kodi we are providing on the web site has it's own set of pages as well.
+
+* `src/pages/addons/<version>/index.tsx` is the main page for each section and has dynamically generate content for featured add-ons, new add-ons, updated addons, as well as the categories of add-ons available.
+* `src/pages/addons/<version>/search.tsx` is the add-on search interface for that Kodi version's add-ons.
+* `src/pages/addons/<version>/top-authors.tsx` is the dynamically generated list of top add-on authors for that Kodi version.
 
 ### Page Generation Code
 Each Kodi version has a set of entries in `gatsby-node.js` that initiates the generation of the pages for the add-ons section.  It looks like this:
@@ -173,7 +154,7 @@ Each Kodi version has a set of entries in `gatsby-node.js` that initiates the ge
 ### Auto-generated Pages
 Each Kodi version has a folder of templates in `/src/templates/<version>/` that generate various pages:
 
-* `/addon.tsx` generates the add-on details page for every add-on.
+* `addon.tsx` generates the add-on details page for every add-on.
 * `author.tsx` generates the author page for everyone author. This is primarily a list of the add-ons that author created.
 * `categories.tsx` generates the page that contains a list of add-ons for a given category.
 
@@ -181,13 +162,13 @@ Each Kodi version has a folder of templates in `/src/templates/<version>/` that 
 
 For each add-ons section you want, you need to do a set of things:
 
-1. Add the new Kodi version to the Github actions workflow file.
+1. Add the new Kodi version to the Github actions workflow file (and delete the one you are retiring as well).
 1. If the new repo is inheriting the addons from the previous version you, then in `/static/images/addons/` copy the folder from the current version of Kodi and rename it to the new version, and in `/src/data/addons/` copy the folder from the current version of Kodi and rename it to the new version.
 1. If the new repo is starting with fresh addons, you will need to run the addon-parser app once on the new repo to generate the needed files and download the new images.
 1. In `gatsby-config.js` look for the `gatsby-source-kodiaddon` section in the plugins area and update the`kodiversion` entry to include the versions of Kodi you want to monitor.
 1. In `gatsby-config.js` copy the section in the sideNav constant (see above for example) from one of the other versions and change the paths and titles as needed.
 1. In `gatsby-node.js` copy the area that initiates the page generation (see above for example) and then change the version name as needed.  Please note that capitalization will matter here, so match your change to the original.
 1. In `src/templates/` copy the folder from the current version of Kodi and rename it to the new version. In each file in that folder, update the graphQL at the bottom to use the correct name for the new add-on branch.
-1. In `/src/pages/addons/` copy the folder from the current version of Kodi and rename it to the new version.  In each file in that folder, update the **MetadataHeader** component call with the correct version name.
-1. In `/src/pages/addons/index.mdx` add a link to the add-ons for the new version of Kodi.
+1. In `/src/pages/addons/` copy the folder from the current version of Kodi and rename it to the new version.  In each file in that folder, update the with the correct version name as needed.
+1. In `/src/content/pages/addons/index.md` add a link to the add-ons for the new version of Kodi (this can be done via the web CMS).
 1. In `/static/admin/config.yml` copy the `files` section (see example above) for the current version of Kodi and the update the version name where needed.
