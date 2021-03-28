@@ -38,7 +38,7 @@ in the location where you want the widget to show.  You can move widgets around 
 - **officialremotes**: a list of the official Kodi software remotes with QR codes to download.
 - **otherwaystohelp**: a button linking to the `/contribute/` page.
 - **jointheteam**: a button linking to the `/contribute/developers/` page.
-- **vistingsponsoring**: a button linking to the /about/sponsors page.
+- **vistingsponsoring**: a button linking to the `/about/sponsors` page.
 
 ## Editing a Published Page
 Find the Page you want to edit and open it. Once you open an entry, you get the same editor you used to create a Page.  Once you save it, you again need to set the store item status to **READY** and the use the **PUBLISH NOW** option in the publish menu.
