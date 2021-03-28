@@ -12,9 +12,7 @@
 
 # Advanced Editing
 [Installing GatsbyJS Locally](Initial-Setup-on-Local-Machine)  
-[Notes on Editing Pages](General-Notes-on-Editing-Pages)  
-[Static Pages](Static-Pages)  
-
+[Notes on Editing Pages](General-Notes-on-Editing-Pages)   
 
 # Dynamic Content
 [Add-ons](Add-ons)
