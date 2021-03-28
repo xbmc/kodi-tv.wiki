@@ -28,10 +28,17 @@ For certain advanced layout options, a Page may include one or more widgets.  Wi
 
 in the location where you want the widget to show.  You can move widgets around by repositioning the above text.  Widgets are pre-built and pre-defined, so if you need a new widget, please submit an issue to this repo so that one of the website admins can help you.  Here are a list of the currently available widgets:
 
-- **downloadlist**: displays an icon list of all the available distributions of Kodi. *This widget does not provide a live preview*
-- **sponsorlist**: displays a list of all Kodi's sponsors by sponsor level. *This widget does not provide a live preview*
+- **downloadlist**: displays an icon list of all the available distributions of Kodi. *This widget does not provide a live preview.*
+- **sponsorlist**: displays a list of all Kodi's sponsors by sponsor level. *This widget does not provide a live preview.*
 - **aboutdisclaimer**: shows a card with a disclaimer message regarding the fact that Kodi comes with no content.
-- **aboutgallery**: shows a set of cards with the major feature categories 
+- **aboutgallery**: shows a set of cards with Kodi's major feature categories and descriptions.
+- **contactnote**: shows a card with additional information about who should contact us via email.
+- **contributegallery**: shows a set of cards with all the ways people can contribute to the Kodi project.
+- **downloadnotice**: similar to *aboutdisclaimer* but with different language
+- **officialremotes**: a list of the official Kodi software remotes with QR codes to download.
+- **otherwaystohelp**: a button linking to the `/contribute/` page.
+- **jointheteam**: a button linking to the `/contribute/developers/` page.
+- **vistingsponsoring**: a button linking to the /about/sponsors page.
 
 ## Editing a Published Page
 Find the Page you want to edit and open it. Once you open an entry, you get the same editor you used to create a Page.  Once you save it, you again need to set the store item status to **READY** and the use the **PUBLISH NOW** option in the publish menu.
