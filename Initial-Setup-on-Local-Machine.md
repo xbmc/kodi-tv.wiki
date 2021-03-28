@@ -1,5 +1,5 @@
 ## Introduction
-If you are working on blog posts, store items, or download distributions, you **DO NOT** need to install anything.  All manangement of those items is done via the Netlify CMS.  If you are just going to change the featured add-ons, you can likely do that with just a text editor and the Github repo for the site. So you wouldn't need to do any of the steps below either.  Please see the section on editing pages for more information.
+If you are working on blog posts, most pages (i.e. those listed in the various page sections of the CMS), download distributions, sponsors, store items, or featured add-ons, you **DO NOT** need to install anything.  All manangement of those items is done via the Netlify CMS.  Please see the section on *Routine Editing* for more information.
 
 ## Installing GatsbyJS
 
@@ -23,6 +23,7 @@ You will need to create some environment variables for things to work properly. 
 AWS_ID=<see team OnePassword>
 AWS_KEY=<see team OnePassword>
 AWS_DBNAME=donations-dev
+NETLIFY_CMS_BACKEND=staging
 GATSBY_PAYPAL_URL=https://www.sandbox.paypal.com/cgi-bin/webscr
 GATSBY_STRIPE_APIKEY=<see team OnePassword>
 GATSBY_SITEURL=https://kodi-tv.netlify.app
