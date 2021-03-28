@@ -4,7 +4,9 @@
 
 # Routine Editing
 [Blog Posts](Blog-Posts)  
+[Pages](Pages)  
 [Download Distributions](Download-Distributions)  
+[Sponsors](Sponsors)  
 [Store Items](Store-Items)  
 [Featured Add-Ons](Featured-Add-Ons)
 
