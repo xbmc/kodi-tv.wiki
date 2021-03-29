@@ -35,3 +35,15 @@ If you do not have access to the Team OnePassword where the kodi-tv API keys are
 You should now be able to type `gatsby develop` from the kodi-tv directory. If all goes well, at the end there will be a message with a URL you can use on your local machine to see the version of the site on your machine.  For the most part, changes you make will be reflected immediately. Sometimes you do have to restart the development server.  To do that, type `CNTL-C` in your command line window and then start the development environment again using `gatsby develop`.
 
 In some cases, Gatsby may fail to run because the executable can't be found in the path.  If you don't want to fix that, you can try using `npm run develop` instead. That takes longer to run, but it does work as an alternative.
+
+## Work Around for Gatsby Bug Causing Error on Page Render
+
+With the current version of Gatsby there appears to be a bug that causes page renders to fail with an error about a StaticQuery not being loaded. The bug seems to occur with installations that include the Netlify CMS (which ours does). If you get an error while rendering pages in development mode, please try this:
+
+1. Run `gatsby develop` as normal and attempt to load a page from your web browser.
+1. When you get the error, open the file `src/components/Header.tsx`
+1. add a space to the file (anywhere at the end of a line), save it, and wait 5 seconds
+1. remove the space, save the file again (this is mostly so it doesn't get flagged by Git as changed), and wait another 5 seconds.
+1. Reload the page in your browser.
+
+That should resolve the error until next time you restart the Gatsby development server, but if you get the error again during the same session, repeat the steps above.
