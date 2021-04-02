@@ -7,7 +7,7 @@ While technically it is possible to edit many of the pages with just a text edit
 
 https://www.gatsbyjs.com/docs/tutorial/part-zero/
 
-**NOTE:** The Gatsby instructions talk about installing and setting a particular version of Node. The primary developer of the new site used Node 14.9.0. It might not matter if you have an existing version that is slightly different than that, but if you're installing from scratch, it's probably worth using that version as the default.
+**NOTE:** The Gatsby instructions talk about installing and setting a particular version of Node. The site is built using Node 15, so you should install that. Node 15.13.0 is listed as Current on the Node.js web site. It might not matter if you have an existing version that is slightly different than that, but if you're installing from scratch, it's probably worth using that version as the default.
 
 ## Getting the Kodi-TV Site Code
 
