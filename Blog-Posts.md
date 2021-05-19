@@ -1,6 +1,6 @@
 ## Introduction
 
-We are using the Netlify CMS for blog posts.  To access the editor, go to https://kodi-tv.netlify.app/admin.  (this URL will change to https://kodi.tv/admin once we move everything into production).  You will need to login with your GitHub credentials, and only team members who have write access to the kodi-tv repo can add or edit blog posts.
+We are using the Netlify CMS for blog posts.  To access the editor, go to https://kodi.tv/admin (note that this URL changed from the previous https://kodi-tv.netlify.app/admin once we moved everything into production).  You will need to login with your GitHub credentials, and only team members who have write access to the kodi-tv repo can add or edit blog posts.
 
 
 ## Workflow
