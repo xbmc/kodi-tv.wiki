@@ -25,7 +25,9 @@ AWS_KEY=<see team OnePassword>
 AWS_DBNAME=donations-dev
 NETLIFY_CMS_BACKEND=staging
 GATSBY_PAYPAL_URL=https://www.sandbox.paypal.com/cgi-bin/webscr
+GATSBY_PAYPAL_BUSINESS=<See team OnePassword>
 GATSBY_STRIPE_APIKEY=<see team OnePassword>
+GATSBY_STRIPE_TYPE=test
 GATSBY_SITEURL=https://kodi-tv.netlify.app
 ```
 If you do not have access to the Team OnePassword where the kodi-tv API keys are stored, please post something in the Slack **#website** channel.
