@@ -162,7 +162,7 @@ Each Kodi version has a folder of templates in `/src/templates/<version>/` that 
 
 For each add-ons section you want, you need to do a set of things:
 
-1. Add the new Kodi version to the Github actions workflow file (and delete the one you are retiring as well).
+1. Add the new Kodi version to the Github actions workflow file (in the `main` branch) and delete the one you are retiring.
 1. Copy the current version folder from `src/data/addons/` and rename it to the current version.
 1. Run the addon-parser app once on the new repo to generate the needed files and download the new images. To do that go to the kodi-tv folder you downloaded and cd to `scripts/addon-parser` and then run `node app.js --kv=<version_name>`.
 1. In `gatsby-config.js` look for the `gatsby-source-kodiaddon` section in the plugins area and update the`kodiversion` entry to include the versions of Kodi you want to monitor.
@@ -171,3 +171,4 @@ For each add-ons section you want, you need to do a set of things:
 1. In `/src/pages/addons/` copy the folder from the current version of Kodi and rename it to the new version.  In each file in that folder, update the with the correct version name as needed.
 1. In `/src/content/pages/addons/index.md` add a link to the add-ons for the new version of Kodi (this can be done via the web CMS).
 1. In `/static/admin/config.yml` copy the `files` section (see example above) for the current version of Kodi and the update the version name where needed.
+1. In `components/Header.tsx` find the Add-ons section of the main menu dict and update it as needed to add/delete the appropriate versions of Kodi.
