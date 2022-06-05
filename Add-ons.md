@@ -163,8 +163,8 @@ Each Kodi version has a folder of templates in `/src/templates/<version>/` that 
 For each add-ons section you want, you need to do a set of things:
 
 1. Add the new Kodi version to the Github actions workflow file (and delete the one you are retiring as well).
-1. If the new repo is inheriting the addons from the previous version you, then in `/static/images/addons/` copy the folder from the current version of Kodi and rename it to the new version, and in `/src/data/addons/` copy the folder from the current version of Kodi and rename it to the new version.
-1. If the new repo is starting with fresh addons, you will need to run the addon-parser app once on the new repo to generate the needed files and download the new images.
+1. Copy the current version folder from `src/data/addons/` and rename it to the current version.
+1. Run the addon-parser app once on the new repo to generate the needed files and download the new images.
 1. In `gatsby-config.js` look for the `gatsby-source-kodiaddon` section in the plugins area and update the`kodiversion` entry to include the versions of Kodi you want to monitor.
 1. In `gatsby-node.js` copy the area that initiates the page generation (see above for example) and then change the version name as needed.  Please note that capitalization will matter here, so match your change to the original.
 1. In `src/templates/` copy the folder from the current version of Kodi and rename it to the new version. In each file in that folder, update the graphQL at the bottom to use the correct name for the new add-on branch.
