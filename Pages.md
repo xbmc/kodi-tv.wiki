@@ -1,6 +1,6 @@
 ## Introduction
 
-We are using the Netlify CMS to manage many, but not all, of the pages on the website.  To access the editor, go to https://kodi-tv.netlify.app/admin.  (this URL will change to https://kodi.tv/admin once we move everything into production).  You will need to login with your GitHub credentials, and only team members who have write access to the kodi-tv repo can add or edit store items.
+We are using the Netlify CMS to manage many, but not all, of the pages on the website.  To access the editor, go to https://kodi.tv/admin.  You will need to login with your GitHub credentials, and only team members who have write access to the kodi-tv repo can add or edit store items.
 
 
 ## Workflow
