@@ -62,7 +62,7 @@ There is a section of the CMS configuration file that defines the area that is u
 
 ### CMS Managed Add-on Pages
 
-The file `src/pages/addons/index.md` is the main page for all add-ons and can be edited via the web CMS.  There is a link in that file to the add-on section for each version of Kodi.
+The file `src/content/pages/addons/index.md` is the main page for all add-ons and can be edited via the web CMS.  There is a link in that file to the add-on section for each version of Kodi.
 
 ### Version Specific Sections
 
